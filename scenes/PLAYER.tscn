@@ -1,0 +1,47 @@
+[gd_scene load_steps=7 format=3 uid="uid://cofot5biua785"]
+
+[ext_resource type="Texture2D" uid="uid://kqjstd5e5s1q" path="res://assets/Oreo Cat - Aichan_owo/Sprite Sheet Cat - Aichan_owo.png" id="1_c2i36"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o1as6"]
+atlas = ExtResource("1_c2i36")
+region = Rect2(0, 192, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4pwr8"]
+atlas = ExtResource("1_c2i36")
+region = Rect2(32, 192, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_acvrp"]
+atlas = ExtResource("1_c2i36")
+region = Rect2(0, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qvl1f"]
+atlas = ExtResource("1_c2i36")
+region = Rect2(32, 96, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_snbfn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o1as6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4pwr8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_acvrp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qvl1f")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 4.0
+}]
+
+[node name="PLAYER" type="CharacterBody2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_snbfn")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.792758
